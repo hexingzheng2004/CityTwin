@@ -6,7 +6,7 @@ An interactive Unity digital twin prototype built to simulate a 3D urban environ
 
 
 ## Demo Video
-▶ [Watch the 64-second demo](【CityTwin-哔哩哔哩】 https://b23.tv/JofTcds)
+▶ [Watch the 64-second demo](https://b23.tv/JofTcds)
 
 ## Overview
 This personal project explores the concept of digital twin within a simplified city scene. Instead of a fully accurate urban simulation, the prototype focuses on real-time state switching, interactive control and visual feedback. It demonstrates how virtual environments can be designed for simulation and educational experimentation.
